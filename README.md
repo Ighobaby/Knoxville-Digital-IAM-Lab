@@ -85,6 +85,7 @@ These limitations are documented rather than presented as completed capabilities
 - Conditional Access policy design.
 - Security assessment and change planning.
 - Troubleshooting and technical documentation.
+- Entra sign-in log and audit log investigation.
 
 ## Project Scope
 
