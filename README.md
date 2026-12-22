@@ -33,6 +33,7 @@ No real employee credentials or production company data are included.
 | Authentication security | Audited authentication methods, Security Defaults and passkey settings | Completed in tenant |
 | Temporary Access Pass | Created and redeemed a one-time TAP, then registered Microsoft Authenticator | Completed end-to-end |
 | Conditional Access | Designed example policies and assessed licensing requirements | Design only |
+| Audit and investigation | Investigated Entra sign-in activity, Security Defaults, device posture and password-change audit events | Completed |
 
 ## Key Practical Scenarios
 
@@ -98,7 +99,6 @@ Planned areas for future development include:
 - Microsoft Graph automation.
 - Enterprise applications and Single Sign-On (SSO).
 - Privileged Identity Management and identity governance, subject to licensing.
-- Audit log investigation and reporting.
 
 ## Author
 
